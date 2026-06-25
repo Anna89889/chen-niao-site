@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chen Niao | Poet & Essayist</title>
+    <style>
+        :root {
+            --bg-color: #fcfbfa;
+            --text-main: #2c2a29;
+            --text-muted: #6e6a66;
+            --accent: #8a9a86;
+            --border: #e6e3df;
+            --font-serif: "Georgia", "Noto Serif SC", "Source Han Serif CN", serif;
+            --font-sans: "Helvetica Neue", "Arial", sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: var(--font-serif);
+            line-height: 1.8;
+            letter-spacing: 0.05em;
+            padding: 0 2rem;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* --- Header & Navigation --- */
+        header {
+            padding: 4rem 0 2rem 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.25rem;
+            font-weight: 400;
+            letter-spacing: 0.15em;
+            text-decoration: none;
+            color: var(--text-main);
+        }
+
+        nav a {
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            text-decoration: none;
+            color: var(--text-muted);
+            margin-left: 1.5rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            padding: 8rem 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 300;
+            margin-bottom: 1rem;
+            letter-spacing: 0.2em;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            font-style: italic;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        /* --- Sections General --- */
+        section {
+            padding: 6rem 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .section-title {
+            font-family: var(--font-sans);
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--text-muted);
+            margin-bottom: 3rem;
+        }
+
+        /* --- About Section --- */
+        .about-text p {
+            font-size: 1.05rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-main);
+        }
+
+        /* --- Works Section --- */
+        .book-item {
+            margin-bottom: 5rem;
+        }
+
+        .book-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .book-title-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 1rem;
+        }
+
+        .book-title {
+            font-size: 1.4rem;
+            font-weight: 400;
+        }
+
+        .book-meta {
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+        }
+
+        .book-description {
+            color: var(--text-main);
+            margin-bottom: 1.5rem;
+        }
+
+        .book-description.bilingual {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            border-left: 1px solid var(--border);
+            padding-left: 1rem;
+            margin-top: 1rem;
+        }
+
+        .buy-link {
+            display: inline-block;
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            text-decoration: none;
+            color: var(--accent);
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.3s;
+        }
+
+        .buy-link:hover {
+            border-bottom: 1px solid var(--accent);
+        }
+
+        /* --- Media Section --- */
+        .media-list {
+            list-style: none;
+        }
+
+        .media-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .media-item a {
+            color: var(--text-main);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .media-item a:hover {
+            color: var(--accent);
+        }
+
+        /* --- Footer --- */
+        footer {
+            padding: 4rem 0;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-family: var(--font-sans);
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        footer p {
+            margin-bottom: 1rem;
+        }
+
+        footer a {
+            color: var(--text-muted);
+            text-decoration: none;
+            margin: 0 0.5rem;
+        }
+
+        footer a:hover {
+            color: var(--accent);
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0 1rem; }
+            header { flex-direction: column; gap: 1rem; }
+            .book-title-row { flex-direction: column; gap: 0.25rem; }
+            .hero h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <a href="#" class="logo">晨鸟 Chen Niao</a>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#works">Works</a>
+                <a href="#media">Media</a>
+            </nav>
+        </header>
+
+        <!-- HERO -->
+        <main>
+            <section class="hero" style="border-top: none;">
+                <h1>晨鸟 · Chen Niao</h1>
+                <p>Writing poetry and essays on memory, silence, and human emotion.</p>
+            </section>
+
+            <!-- ABOUT -->
+            <section id="about">
+                <div class="section-title">The Author</div>
+                <div class="about-text">
+                    <p>Chen Niao is a Chinese poet and essayist whose work focuses on memory, silence, and emotional perception.</p>
+                    <p>Her writing moves between poetry and prose, capturing the subtle emotions hidden within everyday life. Through language, she explores the quiet landscapes of everyday life—where memory lingers, and emotions remain unspoken.</p>
+                    <p>She believes writing is not only expression—but also a way of remembering what time tries to erase.</p>
+                </div>
+            </section>
+
+            <!-- WORKS -->
+            <section id="works">
+                <div class="section-title">Published Works</div>
+
+                <!-- Book 1 -->
+                <div class="book-item">
+                    <div class="book-title-row">
+                        <h3 class="book-title">那天，那人，那眼神</h3>
+                        <span class="book-meta">Essay Collection / 散文集</span>
+                    </div>
+                    <p class="book-description">
+                        A collection of personal essays reflecting on memory, human connection, everyday encounters, and the emotions that shape our lives. Each piece is a journey through moments that linger long after they have passed.
+                    </p>
+                    <p class="book-description bilingual">
+                        有些记忆会消退，而有些记忆则会静静留在心中。这本散文集记录曾经遇见的人、分享过的瞬间，以及那些无法忘记的目光。在时间的流动中，它试图捕捉人心留下的痕迹。
+                    </p>
+                    <a href="https://www.amazon.com/dp/B0GNNZWPH9" target="_blank" class="buy-link">Available on Amazon (EN) →</a> &nbsp;|&nbsp;
+                    <a href="https://www.amazon.com/dp/B0GNLT8VXL" target="_blank" class="buy-link">Available on Amazon (ZH) →</a>
+                </div>
+
+                <!-- Book 2 -->
+                <div class="book-item">
+                    <div class="book-title-row">
+                        <h3 class="book-title">心雨藏诗</h3>
+                        <span class="book-meta">Poetry Collection / 诗集</span>
+                    </div>
+                    <p class="book-description">
+                        A collection of poems exploring emotion, memory, longing, silence, and the quiet landscapes of the human heart. Through simple yet reflective language, these poems capture moments that often remain unspoken.
+                    </p>
+                    <p class="book-description bilingual">
+                        诗人以细腻笔触记录生命中的相遇与离别、欢喜与忧伤。将无法言说的情感化为诗句，让记忆如心雨般落入字里行间。
+                    </p>
+                    <a href="https://www.amazon.com/dp/B0GNPY6DZT" target="_blank" class="buy-link">Available on Amazon (EN) →</a> &nbsp;|&nbsp;
+                    <a href="https://www.amazon.com/dp/B0GNL75SN4" target="_blank" class="buy-link">Available on Amazon (ZH) →</a>
+                </div>
+            </section>
+
+            <!-- MEDIA -->
+            <section id="media">
+                <div class="section-title">Music & Poetry Videos</div>
+                <ul class="media-list">
+                    <li class="media-item">
+                        <a href="https://youtu.be/cPLWtpeAwT0?si=6D_g_vqlBs4tXl-U" target="_blank">飞翔的想念</a>
+                        <span class="book-meta">YouTube</span>
+                    </li>
+                    <li class="media-item">
+                        <a href="https://youtu.be/0m28x5Yn5kY?si=e9UU3THVriGJCqcJ" target="_blank">醉千杯</a>
+                        <span class="book-meta">YouTube</span>
+                    </li>
+                    <li class="media-item">
+                        <a href="https://youtu.be/GN_9m0Mm_cc?si=VgpWaPv5m_hWOX0x" target="_blank">孤单的外衣</a>
+                        <span class="book-meta">YouTube</span>
+                    </li>
+                </ul>
+                <div style="margin-top: 2rem; text-align: center;">
+                    <a href="https://www.youtube.com/@%E6%99%A8%E9%B8%9F" target="_blank" class="buy-link">View Full YouTube Channel</a>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>Chen Niao is a poet and essayist writing about memory, silence, and human emotion through poetry and prose.</p>
+            <p>&copy; 2026 Chen Niao. All rights reserved.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
